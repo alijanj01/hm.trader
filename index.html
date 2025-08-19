@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Free Website</title>
+  <meta name="description" content="Simple, fast, free website template." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a;       /* slate-900 */
+      --card:#111827;     /* gray-900 */
+      --muted:#94a3b8;    /* slate-400 */
+      --text:#e5e7eb;     /* gray-200 */
+      --brand:#22c55e;    /* green-500 */
+      --brand-2:#38bdf8;  /* sky-400 */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:linear-gradient(180deg,#0b1023, #0f172a)}
+    a{color:var(--brand)}
+    .container{max-width:1100px;margin-inline:auto;padding:24px}
+    header{position:sticky;top:0;backdrop-filter:saturate(150%) blur(8px);background:rgba(15,23,42,.6);border-bottom:1px solid rgba(148,163,184,.15);z-index:50}
+    nav{display:flex;align-items:center;gap:18px;justify-content:space-between}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px}
+    .logo-badge{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#0b1023;font-weight:800}
+    .btn{padding:10px 16px;border-radius:12px;border:1px solid rgba(148,163,184,.25);text-decoration:none;display:inline-block}
+    .btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#0b1023;border:none;font-weight:700}
+    .grid{display:grid;gap:22px}
+    .hero{padding:56px 0}
+    .hero h1{font-size:clamp(28px,4vw,48px);line-height:1.1;margin:0 0 10px}
+    .hero p{color:var(--muted);font-size:clamp(14px,2vw,18px)}
+    .cards{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .card{background:rgba(17,24,39,.7);border:1px solid rgba(148,163,184,.15);border-radius:18px;padding:18px}
+    .card h3{margin:8px 0 6px}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(148,163,184,.15);color:var(--muted);font-size:12px}
+    section{padding:36px 0}
+    .section-title{font-size:22px;margin:0 0 8px}
+    .footer{padding:24px 0;color:var(--muted);font-size:14px}
+    .split{grid-template-columns:1.1fr .9fr;align-items:center}
+    .img{
+      width:100%;aspect-ratio:16/10;border-radius:18px;border:1px solid rgba(148,163,184,.15);
+      background:radial-gradient(1200px 400px at -10% -50%, rgba(56,189,248,.35), transparent 60%),
+                 radial-gradient(1200px 400px at 110% 150%, rgba(34,197,94,.25), transparent 60%),
+                 linear-gradient(180deg, #0b1226, #0f172a);
+    }
+    form{display:grid;gap:10px}
+    input, textarea{background:#0b1226;border:1px solid rgba(148,163,184,.25);border-radius:12px;color:var(--text);padding:12px}
+    label{font-size:14px;color:var(--muted)}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media (max-width:900px){.split{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">
+          <div class="logo-badge">A</div>
+          <span>Ali — Portfolio</span>
+        </div>
+        <div>
+          <a class="btn" href="#about">About</a>
+          <a class="btn" href="#services">Services</a>
+          <a class="btn primary" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero split grid">
+      <div>
+        <span class="pill">Free & Fast</span>
+        <h1>Build your presence with a clean, modern one‑page site</h1>
+        <p>Change the text, colors and links in minutes. Host it free on GitHub Pages or Netlify. No frameworks required.</p>
+        <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn" href="#services">See my services</a>
+        </div>
+      </div>
+      <div class="img" aria-hidden="true"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2 class="section-title">About me</h2>
+      <p style="color:var(--muted);max-width:70ch">Write a short intro here. Who are you, what do you do, and what problems do you solve? Keep it to 3–5 lines for easy reading.</p>
+      <div class="grid cards" style="margin-top:16px">
+        <div class="card">
+          <h3>Experience</h3>
+          <p class="muted">3+ years in web automation & scraping. Python, Playwright, and data pipelines.</p>
+        </div>
+        <div class="card">
+          <h3>Tools</h3>
+          <p>Python · JavaScript · Power BI · Excel · Git</p>
+        </div>
+        <div class="card">
+          <h3>Highlights</h3>
+          <ul>
+            <li>500k+ row reports in Excel/Power Query</li>
+            <li>Deployed dashboards with Power BI</li>
+            <li>Built lead-gen scrapers</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <h2 class="section-title">Services</h2>
+      <div class="grid cards">
+        <div class="card">
+          <h3>Web scraping</h3>
+          <p>Custom scrapers with Playwright, anti‑bot strategies, clean CSV/JSON outputs.</p>
+        </div>
+        <div class="card">
+          <h3>Dashboards</h3>
+          <p>Power BI setup, data modeling, and refresh pipelines for business insights.</p>
+        </div>
+        <div class="card">
+          <h3>Automation</h3>
+          <p>Excel/Power Query automation to clean and merge large datasets.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <p style="color:var(--muted)">Use the form (no backend), or link your WhatsApp/Email directly.</p>
+      <div class="grid split">
+        <form onsubmit="sendMessage(event)">
+          <label for="name">Name</label>
+          <input id="name" placeholder="Your name" required>
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" required>
+          <label for="msg">Message</label>
+          <textarea id="msg" rows="4" placeholder="How can I help?" required></textarea>
+          <button class="btn primary" type="submit">Send</button>
+          <p id="form-status" class="pill" aria-live="polite" style="display:none"></p>
+        </form>
+        <div class="card">
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="mailto:you@example.com">Email</a></li>
+            <li><a href="https://wa.me/923001234567" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+          <p style="color:var(--muted);margin-top:12px;font-size:14px">Tip: Replace the links above. For a working form, connect to Formspree, Getform, or Netlify Forms (all have free tiers).</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <span>© <span id="year"></span> Your Name. All rights reserved.</span>
+      <span>Built with ❤ — Free template.</span>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Fake form handler (no backend). Shows a success message and clears fields.
+    function sendMessage(e){
+      e.preventDefault();
+      const status = document.getElementById('form-status');
+      status.style.display = 'inline-block';
+      status.textContent = 'Thanks! Your message was prepared. Connect a real form backend to receive it.';
+      e.target.reset();
+    }
+  </script>
+
+  <!-- How to customize:
+    1) Change the logo letter in .logo-badge and the text next to it.
+    2) Edit headings, paragraphs, and list items.
+    3) Update Quick links to your email/WhatsApp/LinkedIn.
+    4) Optional: tweak brand colors in :root at the top.
+    5) Save this file as index.html and deploy with GitHub Pages or Netlify.
+  -->
+</body>
+</html>
